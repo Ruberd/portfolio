@@ -7,6 +7,7 @@ import Skills from './components/Skills';
 import Footer from './components/Footer';
 import { profile } from './data/profile';
 import { motion } from 'motion/react';
+import Hero from './components/Hero';
 
 function App() {
   return (
@@ -20,6 +21,8 @@ function App() {
       />
 
       <Header />
+
+      <Hero />
 
       <main>
         <Section id="profile" title="Profile">
